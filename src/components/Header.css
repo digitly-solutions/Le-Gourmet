@@ -1,0 +1,42 @@
+.header {
+  width: 100%;
+  padding: 2.5rem 0 1.5rem;
+  text-align: center;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon {
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+}
+
+.logo-text {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: var(--color-text);
+  font-weight: 400;
+  margin-bottom: 0.25rem;
+}
+
+.logo-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: var(--color-text-light);
+  font-weight: 500;
+}
+
+.line {
+  height: 1px;
+  width: 25px;
+  background-color: var(--color-accent);
+  opacity: 0.5;
+}

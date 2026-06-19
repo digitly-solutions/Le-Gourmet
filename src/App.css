@@ -1,0 +1,71 @@
+.app-container {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  display: flex;
+  justify-content: center;
+}
+
+.layout-wrapper {
+  width: 100%;
+  max-width: 1000px; /* Wider for desktop */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 0 1rem;
+}
+
+.menu-title-container {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.menu-title {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: var(--color-accent);
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.main-content {
+  flex: 1;
+  padding-bottom: 6rem; /* Extra padding for the floating button */
+}
+
+.floating-action-container {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 100;
+}
+
+.call-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background-color: var(--color-accent);
+  color: #0B111A; /* Dark text for contrast */
+  border-radius: 50%;
+  box-shadow: 0 4px 20px rgba(184, 151, 89, 0.4);
+  transition: all 0.3s ease;
+}
+
+.call-action-btn:hover {
+  background-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(184, 151, 89, 0.5);
+}
+
+/* For larger screens */
+@media (min-width: 768px) {
+  .layout-wrapper {
+    padding: 0 2rem;
+  }
+  
+  .menu-title {
+    font-size: 2.5rem;
+  }
+}

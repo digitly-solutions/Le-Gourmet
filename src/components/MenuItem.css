@@ -1,0 +1,74 @@
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  transition: all 0.3s ease;
+}
+
+.item-image-container {
+  flex: 0 0 70px;
+  height: 70px;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.item-thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.item-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+  gap: 0.5rem;
+}
+
+.item-name {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.item-price {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.item-description {
+  font-size: 0.75rem;
+  color: var(--color-text-light);
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Hover effect for desktop grid */
+@media (min-width: 768px) {
+  .menu-item {
+    background: rgba(22, 29, 39, 0.5);
+    padding: 1rem;
+    border-radius: var(--border-radius-lg);
+    border: 1px solid rgba(184, 151, 89, 0.05);
+  }
+  
+  .menu-item:hover {
+    transform: translateY(-2px);
+    background: rgba(22, 29, 39, 0.8);
+    border-color: rgba(184, 151, 89, 0.2);
+  }
+}

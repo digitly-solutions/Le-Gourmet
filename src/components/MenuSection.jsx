@@ -2,7 +2,7 @@ import React from 'react';
 import MenuItem from './MenuItem';
 import './MenuSection.css';
 
-const MenuSection = ({ section }) => {
+const MenuSection = ({ section, onItemClick }) => {
   return (
     <section id={section.id} className="menu-section">
       <div className="section-header">
@@ -13,7 +13,7 @@ const MenuSection = ({ section }) => {
       
       <div className="section-items">
         {section.items.map((item) => (
-          <MenuItem key={item.id} item={item} />
+          <MenuItem key={item.id} item={item} onClick={() => onItemClick(item)} />
         ))}
       </div>
     </section>

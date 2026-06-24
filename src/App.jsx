@@ -1,12 +1,15 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Phone } from 'lucide-react';
 import Header from './components/Header';
 import MenuCategories from './components/MenuCategories';
 import MenuSection from './components/MenuSection';
+import ItemModal from './components/ItemModal';
 import { menuData } from './data/menuData';
 import './App.css';
 
 const App = () => {
+  const [selectedItem, setSelectedItem] = useState(null);
+
   const categories = menuData.map(cat => ({
     id: cat.id,
     title: cat.title
@@ -26,7 +29,11 @@ const App = () => {
         <main className="main-content">
           <div className="menu-sections">
             {menuData.map((section) => (
-              <MenuSection key={section.id} section={section} />
+              <MenuSection 
+                key={section.id} 
+                section={section} 
+                onItemClick={setSelectedItem}
+              />
             ))}
           </div>
         </main>
@@ -37,6 +44,10 @@ const App = () => {
           </a>
         </div>
       </div>
+      
+      {selectedItem && (
+        <ItemModal item={selectedItem} onClose={() => setSelectedItem(null)} />
+      )}
     </div>
   );
 };
